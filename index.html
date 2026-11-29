@@ -512,7 +512,25 @@
 <!-- Footer: fill in your name -->
 <footer>Built by Hiro A &middot; BMIS 235</footer>
 </div> <!-- end of "site content" -->
-  
+
+  <!--sessionStorage-->
+  <script>
+  const gate = document.getElementById('sphinx-gate');
+  const input = gate.querySelector('input');
+
+  // 1. If already solved in this tab session, unlock immediately
+  if (sessionStorage.getItem('sphinxSolved') === 'true') {
+    document.body.classList.add('unlocked');
+  }
+
+  // 2. Save the solved status as soon as the pattern matches
+  input.addEventListener('input', () => {
+    if (input.validity.valid) {
+      sessionStorage.setItem('sphinxSolved', 'true');
+    }
+  });
+</script>
+
 </body>
 </html>
 
