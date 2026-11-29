@@ -100,13 +100,16 @@ footer {
   padding: 20px;
 }
 
-/* When the user types the exact match, hide the gate */
-#sphinx-gate:has(input:valid) {
+/* Hide the gate when solved OR already unlocked in sessionStorage */
+#sphinx-gate:has(input:valid),
+body.unlocked #sphinx-gate {
   display: none;
 }
 
-/* When the user types the exact match, reveal your existing website */
-#sphinx-gate:has(input:valid) + #site-content {
+/* Show your site when solved OR already unlocked in sessionStorage */
+#sphinx-gate:has(input:valid) + #site-content,
+body.unlocked #site-content {
   display: block;
 }
+
 
