@@ -5,129 +5,7 @@
   Course: BMIS 235 - HTML-3
 -->
 
-<!-- sphinx code *AI* -->
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>The Sphinx's Gate</title>
-  <link href="https://googleapis.com" rel="stylesheet">
-  <style>
-    body {
-      background-color: #111;
-      color: #eee;
-      font-family: 'Poppins', sans-serif;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      min-height: 100vh;
-      margin: 0;
-      text-align: center;
-    }
 
-    .container {
-      max-width: 480px;
-      width: 90%;
-      padding: 2.5rem;
-      border: 1px solid #333;
-      border-radius: 10px;
-      background-color: #1a1a1a;
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
-    }
-
-    .riddle-prompt {
-      font-size: 1.1rem;
-      line-height: 1.6;
-      color: #d4af37;
-      margin-bottom: 1.5rem;
-    }
-
-    input[type="text"] {
-      width: 80%;
-      padding: 0.75rem;
-      font-family: inherit;
-      font-size: 1rem;
-      text-align: center;
-      background-color: #222;
-      color: #fff;
-      border: 2px solid #444;
-      border-radius: 6px;
-      outline: none;
-      transition: border-color 0.2s;
-    }
-
-    input[type="text"]:focus {
-      border-color: #d4af37;
-    }
-
-    /* Show feedback only when the user has typed something wrong (not empty and not valid) */
-    .feedback {
-      color: #ff5555;
-      font-size: 0.85rem;
-      margin-top: 0.75rem;
-      min-height: 1.2em;
-      opacity: 0;
-      transition: opacity 0.2s;
-    }
-
-    input:not(:placeholder-shown):invalid ~ .feedback {
-      opacity: 1;
-    }
-
-    /* Hide secret content by default */
-    .secret-content {
-      display: none;
-      animation: fadeIn 0.6s ease-in-out;
-    }
-
-    /* When the typed input matches the regex pattern: */
-    input:valid,
-    input:valid ~ .riddle-header,
-    input:valid ~ .feedback {
-      display: none;
-    }
-
-    input:valid ~ .secret-content {
-      display: block;
-    }
-
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(8px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-  </style>
-</head>
-<body>
-
-  <div class="container">
-    <!-- Input sits before the elements it controls so the ~ sibling selector works -->
-    <input 
-      type="text" 
-      required 
-      placeholder="Speak your answer..." 
-      autocomplete="off"
-      pattern="\s*([Aa]\s+)?([Mm][Aa][Nn]|[Hh][Uu][Mm][Aa][Nn]|[Pp][Ee][Rr][Ss][Oo][Nn])\s*"
-    >
-
-    <div class="riddle-header">
-      <h1>Answer the Sphinx</h1>
-      <p class="riddle-prompt">
-        "What walks on four legs in the morning, two legs at noon, and three legs in the evening?"
-      </p>
-    </div>
-
-    <p class="feedback">The Sphinx remains unmoved...</p>
-
-    <!-- Unlocked Content -->
-    <main class="secret-content">
-      <h2>You May Pass</h2>
-      <p>Welcome to the inner sanctum of the website.</p>
-    </main>
-  </div>
-
-</body>
-</html>
 
 <!--body-->
 
@@ -618,6 +496,130 @@
 
 <!-- Footer: fill in your name -->
 <footer>Built by Hiro A &middot; BMIS 235</footer>
+
+</body>
+</html>
+
+<!-- sphinx code *AI* -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Sphinx's Gate</title>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <style>
+    body {
+      background-color: #111;
+      color: #eee;
+      font-family: 'Poppins', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 480px;
+      width: 90%;
+      padding: 2.5rem;
+      border: 1px solid #333;
+      border-radius: 10px;
+      background-color: #1a1a1a;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+    }
+
+    .riddle-prompt {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      color: #d4af37;
+      margin-bottom: 1.5rem;
+    }
+
+    input[type="text"] {
+      width: 80%;
+      padding: 0.75rem;
+      font-family: inherit;
+      font-size: 1rem;
+      text-align: center;
+      background-color: #222;
+      color: #fff;
+      border: 2px solid #444;
+      border-radius: 6px;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    input[type="text"]:focus {
+      border-color: #d4af37;
+    }
+
+    /* Show feedback only when the user has typed something wrong (not empty and not valid) */
+    .feedback {
+      color: #ff5555;
+      font-size: 0.85rem;
+      margin-top: 0.75rem;
+      min-height: 1.2em;
+      opacity: 0;
+      transition: opacity 0.2s;
+    }
+
+    input:not(:placeholder-shown):invalid ~ .feedback {
+      opacity: 1;
+    }
+
+    /* Hide secret content by default */
+    .secret-content {
+      display: none;
+      animation: fadeIn 0.6s ease-in-out;
+    }
+
+    /* When the typed input matches the regex pattern: */
+    input:valid,
+    input:valid ~ .riddle-header,
+    input:valid ~ .feedback {
+      display: none;
+    }
+
+    input:valid ~ .secret-content {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- Input sits before the elements it controls so the ~ sibling selector works -->
+    <input 
+      type="text" 
+      required 
+      placeholder="Speak your answer..." 
+      autocomplete="off"
+      pattern="\s*([Aa]\s+)?([Mm][Aa][Nn]|[Hh][Uu][Mm][Aa][Nn]|[Pp][Ee][Rr][Ss][Oo][Nn])\s*"
+    >
+
+    <div class="riddle-header">
+      <h1>Answer the Sphinx</h1>
+      <p class="riddle-prompt">
+        "What walks on four legs in the morning, two legs at noon, and three legs in the evening?"
+      </p>
+    </div>
+
+    <p class="feedback">The Sphinx remains unmoved...</p>
+
+    <!-- Unlocked Content -->
+    <main class="secret-content">
+      <h2>You May Pass</h2>
+      <p>Welcome to the inner sanctum of the website.</p>
+    </main>
+  </div>
 
 </body>
 </html>
