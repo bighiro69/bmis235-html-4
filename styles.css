@@ -57,27 +57,7 @@ footer {
     color: #777777;
     margin-top: 40px;
 }
-/*video aspect ratio*/
 
-.video-container {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 25px;
-  width: 100%;
-  margin: 30px auto;
-  flex-wrap: nowrap;
-}
-
-.video-container video {
-  display: block;
-  width: calc(50% - 12.5px);
-  max-width: 500px;
-  height: auto;
-  aspect-ratio: 16 / 9;
-  object-fit: contain;
-  border-radius: 8px;
-}
 
 /* GALLERY */
 .blk-gallery {
