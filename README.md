@@ -7,6 +7,7 @@ Path 1 · By hand, and why I picked it.
 
 ## By hand vs by AI
 **I made:** (pages, menu, styles, the blocks you adapted…)
+Photo Gallery Block: to illustrate my top 3 favorite mods to car
 **AI made:** Sphinx / Riddler on entry
 **I checked it by:** 
 Sphinx: Clicking through every page of site made the riddle reappear on the Home Screen so learned about sessionStorage which saved the status of the riddle as being answered even when you left Home
