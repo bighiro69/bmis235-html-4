@@ -11,7 +11,9 @@ Photo Gallery Block: to illustrate my top 3 favorite mods to car
 
 Table Block: To show various scores for why I ranked how I did
 
-**AI made:** Sphinx / Riddler on entry
+Banner Block: Used as a back home button, used AI to educate me on using photos as backgrounds instead of colors
+
+**AI made:** Sphinx / Riddler on entry, Part of Banner Block CSS
 
 **I checked it by:** 
 Sphinx: Clicking through every page of site made the riddle reappear on the Home Screen so learned about sessionStorage which saved the status of the riddle as being answered even when you left Home
