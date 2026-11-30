@@ -8,6 +8,7 @@ Path 1 · By hand, and why I picked it.
 ## By hand vs by AI
 **I made:** (pages, menu, styles, the blocks you adapted…)
 Photo Gallery Block: to illustrate my top 3 favorite mods to car
+
 Table Block: To show various scores for why I ranked how I did
 
 **AI made:** Sphinx / Riddler on entry
