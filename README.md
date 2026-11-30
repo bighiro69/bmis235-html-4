@@ -16,4 +16,4 @@ Banner Block: Used as a back home button, used AI to educate me on using photos 
 **AI made:** Sphinx / Riddler on entry, Part of Banner Block CSS
 
 **I checked it by:** 
-Sphinx: Clicking through every page of site made the riddle reappear on the Home Screen so learned about sessionStorage which saved the status of the riddle as being answered even when you left Home
+Sphinx: Clicking through every page of site made the riddle reappear on the Home Screen so learned about sessionStorage which saved the status of the riddle as being answered even when you left Home, interacting with home button, had a friend test everything incase I forgot something
